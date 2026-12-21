@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Gateway request -->
+<payment id="42" xmlns:g="urn:gateway">
+  <g:amount currency="UZS">5000</g:amount>
+  <note>Paid &amp; closed</note>
+  <raw><![CDATA[ <unparsed> ]]></raw>
+  <empty flag="true"/>
+</payment>

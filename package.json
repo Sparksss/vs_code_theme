@@ -1,0 +1,26 @@
+{
+  "name": "neonlock",
+  "displayName": "NeonLock",
+  "description": "A near-black theme lit by neon blue and green, with no borders.",
+  "version": "0.1.0",
+  "publisher": "neonlock",
+  "license": "MIT",
+  "engines": { "vscode": "^1.90.0" },
+  "categories": ["Themes"],
+  "keywords": ["theme", "dark", "neon", "borderless", "java"],
+  "galleryBanner": { "color": "#07090D", "theme": "dark" },
+  "contributes": {
+    "themes": [
+      {
+        "label": "NeonLock",
+        "uiTheme": "vs-dark",
+        "path": "./themes/neonlock-color-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "package": "npm run build && npm test && npx --yes @vscode/vsce package --no-dependencies --allow-missing-repository"
+  }
+}

@@ -1,0 +1,19 @@
+# Local profile
+spring:
+  datasource:
+    url: "jdbc:postgresql://localhost:5432/sample"
+    pool-size: 10
+    timeout: 2.5
+  profiles: &base
+    active: develop
+    debug: true
+    owner: null
+  fallback: *base
+
+merchants:
+  - name: Demo shop
+    tags: [neon, 'dark']
+  - name: Night market
+    description: |
+      Several lines
+      of plain text
