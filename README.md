@@ -16,4 +16,3 @@ Then run **Preferences: Color Theme** and choose **NeonLock**.
 ## Change it
 
 Colors live in `src/palette.mjs`. After a change, run `npm run build`.
-The full explanation is in `docs/GUIDE.md`.
